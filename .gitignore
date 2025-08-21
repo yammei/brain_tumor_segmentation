@@ -1,0 +1,68 @@
+# -------------------------
+# Python cache / build
+# -------------------------
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# -------------------------
+# Virtual environments
+# -------------------------
+.venv/
+venv/
+env/
+ENV/
+*.env
+
+# -------------------------
+# IDE / editors
+# -------------------------
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# -------------------------
+# Checkpoints / logs / runs
+# -------------------------
+checkpoints/
+outputs/
+runs/
+*.pth
+*.pt
+*.ckpt
+*.log
+
+# -------------------------
+# Dataset archives (optional)
+# comment out if you want dataset versioned
+# -------------------------
+archive/
+*.zip
+*.tar
+*.tar.gz
+
+# -------------------------
+# Jupyter
+# -------------------------
+.ipynb_checkpoints/
+*.ipynb
+
+# -------------------------
+# Plots / figures
+# -------------------------
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.svg
+
+# -------------------------
+# Misc
+# -------------------------
+*.tmp
+*.bak
